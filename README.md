@@ -3,9 +3,6 @@
 ## About the Project
 The **Laser Security System** is a Raspberry Pi security device that detects when a laser tripwire is crossed, triggers visual and audio alarms, and immediately displays a photo of the intruder on a fullscreen monitor. Traditional alarms only make noise without showing who triggered them, while commercial smart cameras require Wi-Fi and monthly subscriptions. This project solves that problem by running completely offline using a laser beam, a digital light sensor, status LEDs, a buzzer, a Raspberry Pi Camera, and a custom Python Tkinter interface.
 
-### Demo Video
-*(Upload your demo video to your repository or link it here)*
-
 ---
 
 ## List of Materials
@@ -21,7 +18,9 @@ The **Laser Security System** is a Raspberry Pi security device that detects whe
 ---
 
 ## How to Wire It
-*(Add a photo of your finished breadboard and Raspberry Pi wiring here)*
+<img width="2592" height="1944" alt="image 000000" src="https://github.com/user-attachments/assets/fc589f71-1e87-43f4-93a0-19f572205f92" />
+<img width="2592" height="1944" alt="image 000000(1)" src="https://github.com/user-attachments/assets/ba796bdd-0c68-4974-9afe-fbb4a87f47dc" />
+
 
 * **Laser Transmitter:** Connect Signal (`S`) to **GPIO 18**, `VCC` to **5V**, and `GND` to **Ground**.
 * **Digital Light Sensor:** Align directly across from the laser beam. Connect Signal (`OUT`) to **GPIO 17**, `VCC` to **3.3V**, and `GND` to **Ground**.

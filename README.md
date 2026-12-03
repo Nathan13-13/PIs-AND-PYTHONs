@@ -1,12 +1,12 @@
 # Laser Security System
 
 ## About the Project
-The **Laser Security System** is a Raspberry Pi security device that detects when a laser tripwire is crossed, triggers visual and audio alarms, and immediately displays a photo of the intruder on a fullscreen monitor. Traditional alarms only make noise without showing who triggered them, while commercial smart cameras require Wi-Fi and monthly subscriptions. This project solves that problem by running completely offline using a laser beam, a digital light sensor, status LEDs, a buzzer, a Raspberry Pi Camera, and a custom Python Tkinter interface.
+The **Laser Security System** is a Raspberry Pi security device that detects when a laser tripwire is crossed, it triggers visual and audio alarms, and immediately displays a photo of the intruder on a full screen monitor. Traditional alarms only make noise without showing who triggered them, while commercial smart cameras require Wi-Fi and monthly subscriptions. This project solves that problem by running completely offline using a laser beam, a digital light sensor, status LEDs, a buzzer, a Raspberry Pi Camera, and a custom Python Tkinter interface.
 
 ---
 
 ## List of Materials
-* Raspberry Pi (running Raspberry Pi OS)
+* Raspberry Pi 4(running Raspberry Pi OS)
 * Breadboard and Jumper Wires
 * 5V Laser Transmitter Module
 * Digital Light / Laser Receiver Sensor (`DigitalInputDevice`)
@@ -47,7 +47,7 @@ The **Laser Security System** is a Raspberry Pi security device that detects whe
    python3 main.py
    ```
    *(Replace `main.py` with your exact `.py` filename if different.)*
-6. The interface will launch in fullscreen showing **SYSTEM SECURE**. Press `Alt + F4` or `Ctrl + C` in the terminal to exit.
+6. The interface will launch in full screen showing **SYSTEM SECURE**. Press `Alt + F4` or `Ctrl + C` in the terminal to exit.
 
 ---
 
@@ -80,7 +80,7 @@ camera = None
 picture_taken = False
 photo_image = None
 
-# Set up a fullscreen black Tkinter window as the security control panel
+# Set up a full screen black Tkinter window as the security control panel
 root = Tk()
 root.title("Laser Security System")
 root.attributes("-fullscreen", True)
